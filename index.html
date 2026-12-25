@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alphy &amp; Chelsea wedding</title>
+<meta name="description" content="You are invited to our wedding, 7th January 2027, Goa.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f58a4b">
+<link rel="icon" href="lantern.webp">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://wedding-invite-alphy-and-chelsea.github.io/">
+<meta property="og:image" content="https://wedding-invite-alphy-and-chelsea.github.io/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Alphy &amp; Chelsea, 7th January 2027">
+<meta property="og:description" content="You are invited to our wedding. Tap to open the invitation.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light;--ink:#14307f;--soft:#26345f;--cream:#fff8e9;--ochre:#f3b540}
+*{box-sizing:border-box;min-width:0}
+html{background:#0f2663}
+body{margin:0 auto;max-width:480px;background:var(--cream);color:var(--soft);font:500 21px/1.45 "Cormorant Garamond",Georgia,serif;text-align:center;overflow-x:clip}
+h1,h2,p{margin:0;text-wrap:balance}
+h1,h2{font-weight:500;line-height:1}
+#top{position:relative;overflow:clip}
+#walk{height:330vh;height:330svh}
+#hero{position:sticky;top:0;height:100vh;height:100svh;min-height:540px;container-type:size;overflow:clip}
+#hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(#ff9d3d8c,#ffa24a00 42%)}
+#pic{--ar:.5655;position:absolute;left:50%;bottom:0;width:max(100cqw,100cqh*var(--ar));aspect-ratio:var(--ar);transform:translateX(-50%);transform-origin:50% 47%;will-change:transform}
+#cam{position:absolute;inset:0;animation:arrive 4s cubic-bezier(.2,.7,.2,1) both;transform-origin:50% 60%}
+#plate{display:block;width:100%;height:100%}
+#bride{position:absolute;left:50%;top:86%;height:34%;aspect-ratio:.7466;translate:-50% -100%;transform-origin:50% 100%;will-change:transform}
+#bride img{position:absolute;inset:0;width:100%;height:100%}
+#b2{left:-10%!important;opacity:0}
+/* figures stand with their feet on the platform; --f feet, --g his height, both in % of the painting */
+#pic{--f:53.4;--g:12.3}
+.fig{position:absolute;left:50%;will-change:transform,opacity}
+#g1,#g2{top:calc(var(--f)*1%);height:calc(var(--g)*1%);translate:-50% -99%}
+#g2{opacity:0}
+#pair{height:calc(var(--g)*1.046%);top:calc(var(--f)*1% + var(--g)*.0575%);translate:-73.3% -100%;opacity:0}
+@keyframes arrive{from{transform:scale(1.16)}}
+#tw i{position:absolute;width:var(--s);height:var(--s);margin:calc(var(--s)/-2);background:radial-gradient(#fff,#ffe9b8 25%,#ffd0a000 65%);animation:tw var(--t) ease-in-out var(--d) infinite both}
+@keyframes tw{0%,60%,100%{opacity:0;transform:scale(.3)}80%{opacity:1;transform:scale(1)}}
+#title{position:absolute;inset:0 0 auto;z-index:3;padding:clamp(26px,5vh,56px) 22px 0;color:#fff;text-shadow:0 1px 3px #8a2a12dd,0 0 20px #a63a18aa;pointer-events:none}
+#title p{font-weight:600;line-height:1.25}
+#title h1{font-size:min(66px,(100cqw - 36px)/6.9);white-space:nowrap;line-height:1;margin:clamp(10px,2vh,20px) 0 clamp(12px,2vh,20px)}
+#title .d{font-size:26px}
+#petals{position:absolute;inset:0;z-index:3;overflow:clip;pointer-events:none;opacity:0;transition:opacity 1.2s}
+#petals.on{opacity:1}
+#petals i{position:absolute;top:-6%;left:var(--x);width:var(--s);height:calc(var(--s)*.72);background:var(--c);border-radius:80% 10% 80% 20%;animation:fall var(--t) linear var(--d) infinite}
+@keyframes fall{to{transform:translate3d(var(--dx),108vh,0) rotate3d(1,.6,.4,900deg)}}
+#sky{position:absolute;inset:0;z-index:2;pointer-events:none}
+.l{position:absolute;top:0;height:100%;left:var(--x);width:var(--w);animation:rise var(--t) linear var(--d) infinite}
+.l img{display:block;width:100%;animation:sway 6s ease-in-out var(--d) infinite alternate}
+.l::before{content:"";position:absolute;left:-75%;width:250%;aspect-ratio:1;top:0;margin-top:-50%;background:radial-gradient(#ffa64d66,#ff5f4500 62%)}
+.l.once{animation-iteration-count:1;animation-fill-mode:both}
+@keyframes rise{from{transform:translate3d(0,102%,0)}to{transform:translate3d(var(--dx),-22%,0)}}
+#sky .l{animation-name:lift}
+@keyframes lift{from{transform:translate3d(0,44%,0);opacity:0}14%{opacity:1}to{transform:translate3d(var(--dx),-14%,0);opacity:1}}
+#hero.off *{animation-play-state:paused!important}#hero.off #sky,#hero.off #petals{visibility:hidden}
+@keyframes sway{from{transform:rotate(-9deg)}to{transform:rotate(6deg)}}
+section{padding:48px 20px}
+.strip{height:58px;background:url(border.webp) center/auto 100% repeat-x;border-block:4px solid #14307f;position:relative;z-index:1}
+.wall{position:absolute;inset:0;overflow:clip;perspective:1100px}
+.wall i{position:absolute;background-image:url(azulejo.webp);backface-visibility:hidden}
+.stage{position:relative;overflow:clip;perspective:1300px}
+#ask.live{background:#14307f}
+#ask{background:url(azulejo.webp) center top/420px}
+.plaque{position:relative;z-index:3;max-width:940px;margin:auto;padding:40px 20px;background:var(--cream);border:3px solid #14307f;outline:9px solid var(--cream);box-shadow:inset 0 0 0 6px var(--cream),inset 0 0 0 8px #e0a52c,0 0 0 12px #14307f,0 14px 34px 10px #0d1f5555}
+#ask h2{font-size:36px;color:var(--ink)}
+.fam{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:860px;margin:28px auto;font-size:23px}
+.req{font-size:24px;max-width:24em;margin:auto;color:var(--ink)}
+#lemon{position:absolute;inset:-160px 0;background:url(lemon.webp) center top/300px}
+#day h2{font-size:38px;color:var(--ink)}
+#count{display:flex;justify-content:center;gap:4%;margin-top:36px}
+#count div{flex:0 1 210px;aspect-ratio:.746;background:url(lantern.webp) center/contain no-repeat;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:4%;color:#fff;font-weight:600;font-size:18px;line-height:1.1;text-shadow:0 1px 4px #8d1238,0 0 12px #b01a40;animation:sway 5s ease-in-out infinite alternate}
+#count div:nth-child(2){animation-delay:-2.2s}#count div:nth-child(3){animation-delay:-3.8s}
+#count b{font-size:44px;line-height:.95;font-weight:600;font-variant-numeric:lining-nums tabular-nums}
+#count.done{font-size:34px;color:var(--ink)}
+#where{display:flex;flex-direction:column;align-items:center;gap:64px;background:linear-gradient(#f8c65c,var(--ochre) 45%,#e99c33)}
+article{width:100%;max-width:400px}
+.win{position:relative;perspective:1100px;margin-bottom:26px}
+.win img{display:block;width:100%;height:auto}
+.win i{position:absolute;left:var(--l);top:var(--tp);width:calc(var(--wd)/2);height:var(--h);overflow:hidden;transform-origin:0 50%;visibility:hidden}
+.win i+i{left:calc(var(--l) + var(--wd)/2);transform-origin:100% 50%}
+.win i img{width:200%;height:100%;max-width:none}.win i+i img{margin-left:-100%}
+.live .win i{visibility:visible;transition:transform 1.9s cubic-bezier(.35,1.3,.5,1)}
+.live .win.open i{transform:rotateY(-128deg)}.live .win.open i+i{transform:rotateY(128deg)}
+article h2{font-size:40px;color:var(--ink)}
+article .t{font-size:36px;color:#9c1f2e;margin:8px 0 4px;font-weight:600;font-variant-numeric:lining-nums}
+article p{font-size:24px;font-weight:600}
+a,button{font:600 20px/1 "Cormorant Garamond",Georgia,serif;min-height:48px;padding:0 26px;border-radius:99px;display:inline-flex;align-items:center;justify-content:center;border:0;cursor:pointer;text-decoration:none;color:#fff;background:#14307f}
+button{color:#3b0b2b;background:linear-gradient(#ffdc8b,#ffab4a)}
+a{margin-top:20px}
+a:hover{background:#24489f}button:hover{background:#ffe6ae}
+:focus-visible{outline:3px solid #9c1f2e;outline-offset:3px}
+#end{color:#e8eeff;min-height:max(100vh,530px);min-height:max(100svh,530px);padding-bottom:26px;display:flex;flex-direction:column;align-items:center;padding-top:clamp(30px,7vh,84px)}
+#sea{position:absolute;inset:0;z-index:-1;background:#011557 url(end.webp) center bottom/100% auto no-repeat;transform-origin:50% 100%}
+#end{position:relative;isolation:isolate;overflow:clip}
+#end h2{font-size:40px;color:#fff}
+#end .fam{width:100%;margin:26px auto;font-size:20px;max-width:640px;gap:12px;line-height:1.25}
+#end button{margin-top:auto}
+#ask,#day{padding:92px 34px}.plaque{padding:34px 12px}.req{font-size:22px}#day h2{font-size:33px}#title{padding-top:18px}#title h1{margin:8px 0}#title .verse{font-size:18px}#ask .fam{grid-template-columns:1fr}
+@media(max-height:600px){#title{padding-top:10px}#title .verse{font-size:16px}#title h1{margin:2px 0;font-size:44px}#title .d{font-size:22px}}
+#music{position:fixed;right:max(16px,50vw - 224px);bottom:16px;z-index:9;display:flex;align-items:center;gap:10px;height:52px;padding:0 20px 0 16px;border:2px solid #fff8e9;border-radius:26px;background:#14307f;color:#fff;font:600 20px/1 "Cormorant Garamond",Georgia,serif;cursor:pointer;box-shadow:0 4px 16px #0d1f5566}
+#music:focus-visible{outline:3px solid #f3b540;outline-offset:3px}
+#music svg{width:22px;height:22px;fill:currentColor;flex:none}
+#music .on,#music.playing .off,#music.playing span,#music.mini span{display:none}#music.playing .on{display:block}#music.playing,#music.mini{padding:0 13px}
+@media(prefers-reduced-motion:reduce){#walk{height:auto}#cam,.l,.l img,#count div,#tw i{animation:none}.l{transform:translateY(var(--y))}#sky .l{transform:translateY(calc(var(--y)*.42))}#tw,#petals{display:none}}
+</style>
+</head>
+<body>
+<script>// weak signal: try a picture again up to four times
+addEventListener('error',e=>{const i=e.target;if(i.tagName!=='IMG')return;const n=+(i.dataset.n||0),s=i.getAttribute('src');if(n<4){i.dataset.n=n+1;setTimeout(()=>{if(i.getAttribute('src')===s){i.removeAttribute('src');i.src=s}},700*(n+1))}},true)</script>
+<main>
+<div id="top">
+  <div id="walk"><div id="hero">
+    <div id="pic"><div id="cam"><img id="plate" src="plate.webp" alt="A painting of a Goan sunset wedding: the bride in a white lace gown and veil walks up a blue aisle edged with azulejo tiles toward the groom, before a white church and a street of colourful Fontainhas houses, with guests seated on both sides"><img class="fig" id="g1" src="groom1.webp" alt=""><img class="fig" id="g2" src="groom2.webp" alt=""><div id="bride"><img id="b1" src="bride.webp" alt=""><img id="b2" src="bride2.webp" alt=""><div id="tw" aria-hidden="true"></div></div><img class="fig" id="pair" src="couple.webp" alt=""></div></div>
+  <div id="title">
+    <p class="verse">He has made everything beautiful in his time.<br>Ecclesiastes 3:11</p>
+    <h1>Alphy &amp; Chelsea</h1>
+    <p class="d">7th January 2027</p>
+  </div>
+  <div id="sky" aria-hidden="true"></div>
+  <div id="petals" aria-hidden="true"></div>
+  </div></div>
+  <div class="strip"></div>
+  <section id="ask" class="stage"><div class="wall" aria-hidden="true"></div><div class="plaque">
+    <h2>We, along with our parents</h2>
+    <div class="fam"><p>Late Hendry D’souza<br>Mrs. Nympha D’souza</p><p>Mr. Edward Martins<br>Mrs. Betty Lobo e Martins</p></div>
+    <p class="req">request the honour of your presence as we unite in the Holy Sacrament of Matrimony.</p>
+  </div></section>
+</div>
+<div class="strip"></div>
+<section id="day" class="stage"><div id="lemon" aria-hidden="true"></div><div class="plaque">
+  <h2>Thursday,<br>7th January 2027</h2>
+  <div id="count"></div>
+</div></section>
+<div class="strip"></div>
+<section id="where">
+  <article><div class="win" style="--l:17.9%;--tp:20%;--wd:63.4%;--h:54.6%"><img src="church.webp" width="900" height="1206" alt="Painting of a couple on the steps of a white Goan church, seen through a Portuguese window with azulejo tiles"><i><img src="shut.webp" alt=""></i><i><img src="shut.webp" alt=""></i></div><h2>Nuptials</h2><p class="t">3.30 pm</p><p>St. Elizabeth’s Church,<br>Ucassaim, Bardez Goa.</p>
+    <a href="https://www.google.com/maps/search/?api=1&query=St+Elizabeth+Church+Ucassaim+Goa">See the route</a></article>
+  <article><div class="win" style="--l:19.7%;--tp:20.3%;--wd:59.6%;--h:51.2%"><img src="river.webp" width="900" height="1206" alt="Painting of a couple dancing at a riverside reception in Goa, seen through a Portuguese window with azulejo tiles"><i><img src="shut.webp" alt=""></i><i><img src="shut.webp" alt=""></i></div><h2>Reception to follow</h2><p class="t">7:00 pm</p><p>River Banks,<br>Siolim, Bardez Goa.</p>
+    <a href="https://www.google.com/maps/search/?api=1&query=River+Banks+Siolim+Goa">See the route</a></article>
+</section>
+<div class="strip"></div>
+<section id="end">
+  <div id="sea" aria-hidden="true"></div>
+  <h2>Make it on time,<br>make it memorable!</h2>
+  <div class="fam"><p>Vansa Waddo,<br>Ucassaim</p><p>Sallis Vaddo,<br>Parra</p></div>
+  <button id="light" type="button">Light a lantern</button>
+</section>
+</main>
+<button id="music" type="button" aria-label="Play music"><svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v11.6A4 4 0 1 0 11 18V8l8-2v6.600A4 4 0 1 0 21 16V1z"/></svg><svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h5v16H5zM14 4h5v16h-5z"/></svg><span>Play music</span></button>
+<audio id="song" src="song.mp3" loop preload="none"></audio>
+<script>
+{
+const $=i=>document.getElementById(i),r=(a=1,b=0)=>b+(a-b)*Math.random();
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// paper lanterns: far ones small and slow, near ones large at the edges
+const lamp=(box,x,w,t,d,once)=>{const e=document.createElement('div');e.className='l'+(once?' once':'');
+ e.style.cssText=`--x:${x}%;--w:${w}px;--t:${t}s;--d:${d}s;--dx:${r(60,-60)}px;--y:${r(90)}%`;
+ e.innerHTML='<img src="lantern.webp" alt="">';box.append(e);
+ if(once)e.addEventListener('animationend',v=>{if(v.target===e)e.remove()})};
+const side=v=>v<50?v*.46:77+(v-50)*.46; // leave the middle clear
+const n=18,m=7,slow=1;
+for(let i=0;i<n;i++)lamp($('sky'),side((i*61.8)%100)-2,r(20,10),r(80,58)*slow,-(i+r())/n*70);
+for(let i=0;i<m;i++)lamp($('sky'),i%2?r(95,88):r(-4,-13),r(36,24),r(46,34)*slow,-(i+r())/m*40);
+// sequins catching the light on the veil, placed on the painting itself
+$('tw').innerHTML=Array.from({length:32},()=>{const k=Math.sqrt(r());return `<i style="left:${50+r(1,-1)*(7+36*k*k)}%;top:${16+80*k}%;--s:${r(20,9)}px;--t:${r(5,2.4)}s;--d:${-r(5)}s"></i>`}).join('');
+$('petals').innerHTML=Array.from({length:26},()=>`<i style="--x:${r(100,-5)}%;--s:${r(17,8)}px;--t:${r(11,6)}s;--d:${-r(11)}s;--dx:${r(120,-120)}px;--c:${['#e0218a','#f04fa3','#fff4ea','#ffd3a8'][r(4)|0]}"></i>`).join('');
+// guests release a lantern into the closing sky
+$('light').addEventListener('click',()=>{if($('end').querySelectorAll('.l').length<40)lamp($('end'),r(86,4),r(44,28),13,0,!calm)});
+// countdown to the nuptials, Goa time
+const at=Date.parse('2027-01-07T15:30:00+05:30'),c=$('count');
+c.innerHTML=['days','hours','minutes'].map(u=>`<div><b></b><span>${u}</span></div>`).join('');
+let shown=calm?1:0; // the numbers count up when the lanterns arrive
+const tick=()=>{const m=Math.floor((at-Date.now())/6e4);
+ if(m<0){c.className='done';c.textContent=m>-1440?'Today is the day':'Thank you for celebrating with us';return}
+ [m/1440,m/60%24,m%60].forEach((v,i)=>{v=Math.floor(v*shown);c.children[i].firstChild.textContent=v;c.children[i].lastChild.textContent=['day','hour','minute'][i]+(v===1?'':'s')})};
+tick();const id=setInterval(()=>{tick();if(c.className)clearInterval(id)},15e3);
+
+// ---- scroll story ----
+if(!calm){
+const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),seg=(p,a,b)=>cl((p-a)/(b-a)),mix=(a,b,k)=>a+(b-a)*k,out=k=>1-(1-k)**3;
+const back=k=>1+2.2*(k-1)**3+1.2*(k-1)**2; // small overshoot
+const wall=document.querySelector('.wall'),ask=$('ask'),day=$('day'),where=$('where'),end=$('end');
+const strips=[...document.querySelectorAll('.strip')],wins=[...document.querySelectorAll('.win')];
+const lines=[...document.querySelectorAll('.plaque>*:not(#count),article>*:not(.win),#end>h2,#end>.fam')];
+let cells=[],vh=innerHeight,y=scrollY,flown=false,met=false,counted=false;
+// one element per azulejo, cut from the same sheet
+const tiles=()=>{vh=innerHeight;const s=105,w=ask.clientWidth,h=ask.clientHeight,n=Math.ceil(w/s/2)*2,x0=(w-n*s)/2;
+ wall.innerHTML='';cells=[];
+ for(let j=0;j*s<h;j++)for(let i=0;i<n;i++){const e=document.createElement('i');
+  e.style.cssText=`left:${x0+i*s}px;top:${j*s}px;width:${s+.6}px;height:${s+.6}px;background-size:${s*4}px ${s*3}px;background-position:${-(i%4)*s}px ${-(j%3)*s}px`;
+  wall.append(e);cells.push({e,y:j*s,d:((i*7+j*5)%9)/9*.22+Math.abs(i-n/2+.5)/n*.12,k:-1})}};
+ask.classList.add('live');where.classList.add('live');tiles();
+let lw=innerWidth;const ro=new ResizeObserver(()=>{if(innerWidth!==lw||Math.abs(ask.clientHeight-wall.dataset.h)>4){lw=innerWidth;tiles();wall.dataset.h=ask.clientHeight;kick()}});
+wall.dataset.h=ask.clientHeight;ro.observe(ask);
+let gone=false;
+const draw=()=>{
+ const top=e=>e.offsetTop+(e.offsetParent&&e.offsetParent!==document.body?e.offsetParent.offsetTop:0)-y, sc=y/vh;
+ const away=y>$('walk').offsetHeight;$('hero').classList.toggle('off',away);
+ if(!away||!gone){gone=away;
+ // 1. the bride walks up the aisle and stands beside the groom
+ const p=cl(y/(vh*2.2)),w=seg(p,.03,.55),[y0,y1,s1,gh]=[86,53.9,.35,.123];
+ const ph=$('pic').clientHeight,near=seg(p,.42,.58),T=seg(p,.62,.88),step=Math.sin(w*Math.PI*14)*(w>0&&w<1?1:0);
+ const ease=k=>k*k*(3-2*k),close=ease(seg(T,.3,.72)),gx=ease(seg(p,.46,.6))*.014*ph,S=gh*1.046*ph,bx=mix(-near*.05*ph,gx-.19*S,close);
+ const g=ease(seg(T,.02,.3)),h=ease(seg(T,.1,.42)),u=ease(seg(T,.66,.9)),dip=k=>1-.22*Math.sin(k*Math.PI); // a slight narrowing sells the turn
+ $('pic').style.transform=`translateX(-50%) scale(${1+out(seg(p,0,.92))*.3})`;
+ $('bride').style.transform=`translate3d(${bx}px,${mix(0,(y1-y0)/100*ph,w)-Math.abs(step)*3}px,0) scale(${mix(1,s1,w)}) rotate(${step*.7}deg) scaleX(${dip(h)})`;
+ const fade=(a,b,k)=>{$(b).style.opacity=cl(k*2);$(a).style.opacity=cl(2-k*2)};
+ fade('b1','b2',h);fade('g1','g2',g);$('tw').style.opacity=1-h;
+ $('g1').style.transform=$('g2').style.transform=`translate3d(${gx}px,0,0) scaleX(${dip(g)})`;
+ $('pair').style.transform=`translate3d(${gx}px,0,0)`;$('pair').style.opacity=cl(u*2);$('bride').style.opacity=cl(2-u*2);if(u>0)$('g2').style.opacity=cl(2-u*2);
+ const f=seg(p,.05,.26);$('title').style.transform=`translate3d(0,${-f*vh*.16}px,0) scale(${1-f*.12})`;$('title').style.opacity=1-f;
+ if((p>.84)!==met){met=p>.84;$('petals').classList.toggle('on',met);if(met&&$('sky').childElementCount<60)for(let i=0;i<7;i++)lamp($('sky'),side(r(100))-2,r(30,14),r(15,9),r(1.6),true)}
+ }
+ // 2. border tiles slide, alternating direction
+ strips.forEach((e,i)=>{const a=top(e);if(a>-120&&a<vh+20)e.style.backgroundPositionX=`calc(50% + ${(i%2?1:-1)*(vh-a)*.45}px)`});
+ // 3. each azulejo flips onto the wall
+ const at0=top(ask);if(at0<vh*1.1&&at0>-ask.clientHeight)for(const o of cells){const k=cl((vh*(.98-o.d)-(at0+o.y))/(vh*.34));if(k!==o.k){o.k=k;o.e.style.opacity=cl(k*3);o.e.style.transform=k===1?'none':`rotateY(${(1-out(k))*-170}deg) scale(${mix(.55,1,out(k))})`}}
+ // 4. panels tilt up into place, lines follow
+ for(const s of[ask,day]){const q=s.querySelector('.plaque'),k=out(seg(vh-top(s),vh*.12,vh*.72));q.style.transform=k===1?'none':`translate3d(0,${(1-k)*150}px,0) rotateX(${(1-k)*-38}deg) scale(${mix(.86,1,k)})`}
+ $('lemon').style.transform=`translate3d(0,${cl((top(day)-vh*.2)/vh,-1,1)*130}px,0)`;
+ for(const e of lines){const b=e.getBoundingClientRect(),m=+e.dataset.m||0,k=out(cl((vh*.97-(b.top-m))/(vh*.24))),v=(1-k)*46;e.dataset.m=v;e.style.translate=`0 ${v}px`;e.style.opacity=k}
+ // 5. countdown lanterns float up and the numbers run
+ const ct=top(day)+c.offsetTop;[...c.children].forEach((e,i)=>{if(e.nodeType!==1)return;const k=back(cl((vh*(.98-i*.07)-ct)/(vh*.38)));e.style.translate=`0 ${(1-k)*260}px`;e.style.opacity=cl(k*2)});
+ if(!counted&&ct<vh*.72){counted=true;const t0=performance.now(),run=n=>{shown=out(cl((n-t0)/1700));if(!c.className)tick();if(shown<1)requestAnimationFrame(run)};requestAnimationFrame(run)}
+ // 6. shutters stay shut until the window is in full view, then swing open
+ wins.forEach(e=>{const b=e.getBoundingClientRect(),m=(b.top+b.height/2)/vh;if(m<.56)e.classList.add('open');else if(m>.9)e.classList.remove('open')});
+ // 7. the night scene settles and lanterns go up by themselves
+ const e1=seg(vh-top(end),0,vh*.95);$('sea').style.transform=`scale(${mix(1.28,1,out(e1))})`;
+ if(!flown&&e1>.55){flown=true;for(let i=0;i<9;i++)lamp(end,r(94,0),r(34,16),r(17,10),r(4),true)}
+};
+// ease toward the real scroll position so wheels and touch both feel smooth
+let on=0;const loop=()=>{const g=scrollY-y;y+=Math.abs(g)<.4?g:g*.16;draw();on=y===scrollY?0:requestAnimationFrame(loop)};
+const kick=()=>{if(!on)on=requestAnimationFrame(loop)};
+addEventListener('scroll',kick,{passive:true});addEventListener('resize',()=>{if(Math.abs(innerHeight-vh)>120)vh=innerHeight;kick()});addEventListener('load',kick);
+draw();
+}
+}
+</script>
+<script>{
+// Browsers only allow sound after a tap, so the first tap anywhere starts the song; the button pauses it.
+const a=document.getElementById('song'),b=document.getElementById('music');let used=false,wait=false;
+const show=()=>{const on=!a.paused;b.classList.toggle('playing',on);b.setAttribute('aria-label',on?'Pause music':'Play music')};
+const play=()=>a.play().then(()=>{used=true}).catch(show);
+a.addEventListener('play',show);a.addEventListener('pause',show);
+addEventListener('scroll',()=>b.classList.toggle('mini',scrollY>innerHeight*.5),{passive:true});
+b.addEventListener('click',()=>{if(a.paused)play();else{used=true;a.pause()}});
+document.addEventListener('click',e=>{if(!used&&!e.target.closest('#music,a'))play()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){wait=!a.paused;a.pause()}else if(wait){wait=false;play()}});
+}</script>
+</body>
+</html>
