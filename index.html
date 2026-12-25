@@ -16,6 +16,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="Alphy &amp; Chelsea, 7th January 2027">
 <meta property="og:description" content="You are invited to our wedding. Tap to open the invitation.">
+<link rel="preload" as="image" href="plate.webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap">
 <style>
 :root{color-scheme:light;--ink:#14307f;--soft:#26345f;--cream:#fff8e9;--ochre:#f3b540}
@@ -29,7 +31,7 @@ h1,h2{font-weight:500;line-height:1}
 #hero{position:sticky;top:0;height:100vh;height:100svh;min-height:540px;container-type:size;overflow:clip}
 #hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(#ff9d3d8c,#ffa24a00 42%)}
 #pic{--ar:.5655;position:absolute;left:50%;bottom:0;width:max(100cqw,100cqh*var(--ar));aspect-ratio:var(--ar);transform:translateX(-50%);transform-origin:50% 47%;will-change:transform}
-#cam{position:absolute;inset:0;animation:arrive 4s cubic-bezier(.2,.7,.2,1) both;transform-origin:50% 60%}
+#cam{position:absolute;inset:0;background:url(data:image/webp;base64,UklGRpQBAABXRUJQVlA4IIgBAADQCACdASocADIAPuVcp02pJSOiM/maqSAciWwAgi5BSrbgPdgbCNoEAe6/kGvp1JkaPtAX5eQb1LkeTR0KjAjv5UMCLZuMkkdP/LLqwXaAAPaoGRxlLISdSLo6gNsdJWHPQWaJ+r/7Dx9cGncX/+w6FdBxTfT72NzRp1ZDOIE7qgTz9v0dn/GojYrdcVLju89Rn+35hTAG9k35fujbWO0S3uPAgHJUM7yrZDjOPcDQC4nhwZu5FAPuNRAQ40wmAl9dmI8vUTUkZ/9FQ69L7+ERJAIq8R1W09tldVjhqlP1yFR/kDXD5h/mqd7aAKYT4Vx6dRW/YLaupbQz5449KNVhzbuturoZuESmK6O4PmqTtYRDWf6v5eex4FI4Cvian1V8/vgHVhm22dROv4y6AWprJjPa9fLv/pBHQ25PBX1MdGn4aN0N4zfZju4mcoMXqvSHmNDPKnz3Avtrlzqc22wPzfJtI1BZZU5dKEb8c4OzkLiqLIdt1dK2WQ8jaLfqWtSmePrhS/6AAA==) 0 0/100% 100%;animation:arrive 4s cubic-bezier(.2,.7,.2,1) both;transform-origin:50% 60%}
 #plate{display:block;width:100%;height:100%}
 #bride{position:absolute;left:50%;top:86%;height:34%;aspect-ratio:.7466;translate:-50% -100%;transform-origin:50% 100%;will-change:transform}
 #bride img{position:absolute;inset:0;width:100%;height:100%}
@@ -62,17 +64,18 @@ h1,h2{font-weight:500;line-height:1}
 #hero.off *{animation-play-state:paused!important}#hero.off #sky,#hero.off #petals{visibility:hidden}
 @keyframes sway{from{transform:rotate(-9deg)}to{transform:rotate(6deg)}}
 section{padding:48px 20px}
-.strip{height:58px;background:url(border.webp) center/auto 100% repeat-x;border-block:4px solid #14307f;position:relative;z-index:1}
+.strip{height:58px;background:#dfe6f2;overflow:hidden;border-block:4px solid #14307f;position:relative;z-index:1}
+.strip i{position:absolute;inset:0 -100px;background:var(--border,none) 0 0/100px 50px repeat-x;will-change:transform}
 .wall{position:absolute;inset:0;overflow:clip;perspective:1100px}
-.wall i{position:absolute;background-image:url(azulejo.webp);backface-visibility:hidden}
+.wall i{position:absolute;background-image:var(--azulejo,none);backface-visibility:hidden}
 .stage{position:relative;overflow:clip;perspective:1300px}
 #ask.live{background:#14307f}
-#ask{background:url(azulejo.webp) center top/420px}
+#ask{background:var(--azulejo,none) center top/420px}
 .plaque{position:relative;z-index:3;max-width:940px;margin:auto;padding:40px 20px;background:var(--cream);border:3px solid #14307f;outline:9px solid var(--cream);box-shadow:inset 0 0 0 6px var(--cream),inset 0 0 0 8px #e0a52c,0 0 0 12px #14307f,0 14px 34px 10px #0d1f5555}
 #ask h2{font-size:36px;color:var(--ink)}
 .fam{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:860px;margin:28px auto;font-size:23px}
 .req{font-size:24px;max-width:24em;margin:auto;color:var(--ink)}
-#lemon{position:absolute;inset:-160px 0;background:url(lemon.webp) center top/300px}
+#lemon{position:absolute;inset:-160px 0;background:var(--lemon,none) center top/300px}
 #day h2{font-size:38px;color:var(--ink)}
 #count{display:flex;justify-content:center;gap:4%;margin-top:36px}
 #count div{flex:0 1 210px;aspect-ratio:.746;background:url(lantern.webp) center/contain no-repeat;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:4%;color:#fff;font-weight:600;font-size:18px;line-height:1.1;text-shadow:0 1px 4px #8d1238,0 0 12px #b01a40;animation:sway 5s ease-in-out infinite alternate}
@@ -81,6 +84,7 @@ section{padding:48px 20px}
 #count.done{font-size:34px;color:var(--ink)}
 #where{display:flex;flex-direction:column;align-items:center;gap:64px;background:linear-gradient(#f8c65c,var(--ochre) 45%,#e99c33)}
 article{width:100%;max-width:400px}
+img[data-src]{opacity:0}.win img{transition:opacity .5s}
 .win{position:relative;perspective:1100px;margin-bottom:26px}
 .win img{display:block;width:100%;height:auto}
 .win i{position:absolute;left:var(--l);top:var(--tp);width:calc(var(--wd)/2);height:var(--h);overflow:hidden;transform-origin:0 50%;visibility:hidden}
@@ -97,11 +101,11 @@ a{margin-top:20px}
 a:hover{background:#24489f}button:hover{background:#ffe6ae}
 :focus-visible{outline:3px solid #9c1f2e;outline-offset:3px}
 #end{color:#e8eeff;min-height:max(100vh,530px);min-height:max(100svh,530px);padding-bottom:26px;display:flex;flex-direction:column;align-items:center;padding-top:clamp(30px,7vh,84px)}
-#sea{position:absolute;inset:0;z-index:-1;background:#011557 url(end.webp) center bottom/100% auto no-repeat;transform-origin:50% 100%}
+#sea{position:absolute;inset:0;z-index:-1;background:#011557 var(--end,none) center bottom/100% auto no-repeat;transform-origin:50% 100%}
 #end{position:relative;isolation:isolate;overflow:clip}
 #end h2{font-size:40px;color:#fff}
 #end .fam{width:100%;margin:26px auto;font-size:20px;max-width:640px;gap:12px;line-height:1.25}
-#end button{margin-top:auto}
+#end button{margin-top:auto;position:relative;z-index:2}
 #ask,#day{padding:92px 34px}.plaque{padding:34px 12px}.req{font-size:22px}#day h2{font-size:33px}#title{padding-top:18px}#title h1{margin:8px 0}#title .verse{font-size:18px}#ask .fam{grid-template-columns:1fr}
 @media(max-height:600px){#title{padding-top:10px}#title .verse{font-size:16px}#title h1{margin:2px 0;font-size:44px}#title .d{font-size:22px}}
 #music{position:fixed;right:max(16px,50vw - 224px);bottom:16px;z-index:9;display:flex;align-items:center;gap:10px;height:52px;padding:0 20px 0 16px;border:2px solid #fff8e9;border-radius:26px;background:#14307f;color:#fff;font:600 20px/1 "Cormorant Garamond",Georgia,serif;cursor:pointer;box-shadow:0 4px 16px #0d1f5566}
@@ -112,12 +116,22 @@ a:hover{background:#24489f}button:hover{background:#ffe6ae}
 </style>
 </head>
 <body>
-<script>// weak signal: try a picture again up to four times
-addEventListener('error',e=>{const i=e.target;if(i.tagName!=='IMG')return;const n=+(i.dataset.n||0),s=i.getAttribute('src');if(n<4){i.dataset.n=n+1;setTimeout(()=>{if(i.getAttribute('src')===s){i.removeAttribute('src');i.src=s}},700*(n+1))}},true)</script>
+<script>
+// Pictures load in the order guests meet them, three at a time, and each is retried on weak signal.
+// An animation waits until its own pictures are ready.
+const ready={};
+const getPic=(name,n=0)=>new Promise(res=>{const i=new Image();i.onload=()=>(i.decode?i.decode().catch(()=>{}):Promise.resolve()).then(()=>res(true));
+ i.onerror=()=>n<6?setTimeout(()=>getPic(name,n+1).then(res),600*(n+1)):res(false);i.src=name+'.webp'});
+const showPic=name=>{ready[name]=performance.now();document.documentElement.style.setProperty('--'+name,`url(${name}.webp)`);
+ document.querySelectorAll(`img[data-src="${name}.webp"],img[src="${name}.webp"]`).forEach(e=>{if(e.dataset.src||!e.naturalWidth){e.src=name+'.webp';delete e.dataset.src}});dispatchEvent(new Event('pic'))};
+const loadPics=async()=>{const run=async list=>{const next=async()=>{const n=list.shift();if(!n)return;if(await getPic(n))showPic(n);await next()};await Promise.all([next(),next(),next()])};
+ await run(['plate','bride','groom1','lantern']);await run(['bride2','groom2','couple','border','azulejo','lemon','church','shut','river','end'])};
+loadPics();
+</script>
 <main>
 <div id="top">
   <div id="walk"><div id="hero">
-    <div id="pic"><div id="cam"><img id="plate" src="plate.webp" alt="A painting of a Goan sunset wedding: the bride in a white lace gown and veil walks up a blue aisle edged with azulejo tiles toward the groom, before a white church and a street of colourful Fontainhas houses, with guests seated on both sides"><img class="fig" id="g1" src="groom1.webp" alt=""><img class="fig" id="g2" src="groom2.webp" alt=""><div id="bride"><img id="b1" src="bride.webp" alt=""><img id="b2" src="bride2.webp" alt=""><div id="tw" aria-hidden="true"></div></div><img class="fig" id="pair" src="couple.webp" alt=""></div></div>
+    <div id="pic"><div id="cam"><img id="plate" src="plate.webp" alt="A painting of a Goan sunset wedding: the bride in a white lace gown and veil walks up a blue aisle edged with azulejo tiles toward the groom, before a white church and a street of colourful Fontainhas houses, with guests seated on both sides"><img class="fig" id="g1" src="groom1.webp" alt=""><img class="fig" id="g2" data-src="groom2.webp" alt=""><div id="bride"><img id="b1" src="bride.webp" alt=""><img id="b2" data-src="bride2.webp" alt=""><div id="tw" aria-hidden="true"></div></div><img class="fig" id="pair" data-src="couple.webp" alt=""></div></div>
   <div id="title">
     <p class="verse">He has made everything beautiful in his time.<br>Ecclesiastes 3:11</p>
     <h1>Alphy &amp; Chelsea</h1>
@@ -126,26 +140,26 @@ addEventListener('error',e=>{const i=e.target;if(i.tagName!=='IMG')return;const 
   <div id="sky" aria-hidden="true"></div>
   <div id="petals" aria-hidden="true"></div>
   </div></div>
-  <div class="strip"></div>
+  <div class="strip"><i></i></div>
   <section id="ask" class="stage"><div class="wall" aria-hidden="true"></div><div class="plaque">
     <h2>We, along with our parents</h2>
     <div class="fam"><p>Late Hendry D’souza<br>Mrs. Nympha D’souza</p><p>Mr. Edward Martins<br>Mrs. Betty Lobo e Martins</p></div>
     <p class="req">request the honour of your presence as we unite in the Holy Sacrament of Matrimony.</p>
   </div></section>
 </div>
-<div class="strip"></div>
+<div class="strip"><i></i></div>
 <section id="day" class="stage"><div id="lemon" aria-hidden="true"></div><div class="plaque">
   <h2>Thursday,<br>7th January 2027</h2>
   <div id="count"></div>
 </div></section>
-<div class="strip"></div>
+<div class="strip"><i></i></div>
 <section id="where">
-  <article><div class="win" style="--l:17.9%;--tp:20%;--wd:63.4%;--h:54.6%"><img src="church.webp" width="900" height="1206" alt="Painting of a couple on the steps of a white Goan church, seen through a Portuguese window with azulejo tiles"><i><img src="shut.webp" alt=""></i><i><img src="shut.webp" alt=""></i></div><h2>Nuptials</h2><p class="t">3.30 pm</p><p>St. Elizabeth’s Church,<br>Ucassaim, Bardez Goa.</p>
+  <article><div class="win" style="--l:17.9%;--tp:20%;--wd:63.4%;--h:54.6%"><img data-src="church.webp" width="900" height="1206" alt="Painting of a couple on the steps of a white Goan church, seen through a Portuguese window with azulejo tiles"><i><img data-src="shut.webp" alt=""></i><i><img data-src="shut.webp" alt=""></i></div><h2>Nuptials</h2><p class="t">3.30 pm</p><p>St. Elizabeth’s Church,<br>Ucassaim, Bardez Goa.</p>
     <a href="https://www.google.com/maps/search/?api=1&query=St+Elizabeth+Church+Ucassaim+Goa">See the route</a></article>
-  <article><div class="win" style="--l:19.7%;--tp:20.3%;--wd:59.6%;--h:51.2%"><img src="river.webp" width="900" height="1206" alt="Painting of a couple dancing at a riverside reception in Goa, seen through a Portuguese window with azulejo tiles"><i><img src="shut.webp" alt=""></i><i><img src="shut.webp" alt=""></i></div><h2>Reception to follow</h2><p class="t">7:00 pm</p><p>River Banks,<br>Siolim, Bardez Goa.</p>
+  <article><div class="win" style="--l:19.7%;--tp:20.3%;--wd:59.6%;--h:51.2%"><img data-src="river.webp" width="900" height="1206" alt="Painting of a couple dancing at a riverside reception in Goa, seen through a Portuguese window with azulejo tiles"><i><img data-src="shut.webp" alt=""></i><i><img data-src="shut.webp" alt=""></i></div><h2>Reception to follow</h2><p class="t">7:00 pm</p><p>River Banks,<br>Siolim, Bardez Goa.</p>
     <a href="https://www.google.com/maps/search/?api=1&query=River+Banks+Siolim+Goa">See the route</a></article>
 </section>
-<div class="strip"></div>
+<div class="strip"><i></i></div>
 <section id="end">
   <div id="sea" aria-hidden="true"></div>
   <h2>Make it on time,<br>make it memorable!</h2>
@@ -206,7 +220,7 @@ const draw=()=>{
  if(!away||!gone){gone=away;
  // 1. the bride walks up the aisle and stands beside the groom
  const p=cl(y/(vh*2.2)),w=seg(p,.03,.55),[y0,y1,s1,gh]=[86,53.9,.35,.123];
- const ph=$('pic').clientHeight,near=seg(p,.42,.58),T=seg(p,.62,.88),step=Math.sin(w*Math.PI*14)*(w>0&&w<1?1:0);
+ const ph=$('pic').clientHeight,near=seg(p,.42,.58),T=ready.bride2&&ready.groom2&&ready.couple?seg(p,.62,.88)*cl((performance.now()-Math.max(ready.bride2,ready.groom2,ready.couple))/900):0,step=Math.sin(w*Math.PI*14)*(w>0&&w<1?1:0);
  const ease=k=>k*k*(3-2*k),close=ease(seg(T,.3,.72)),gx=ease(seg(p,.46,.6))*.014*ph,S=gh*1.046*ph,bx=mix(-near*.05*ph,gx-.19*S,close);
  const g=ease(seg(T,.02,.3)),h=ease(seg(T,.1,.42)),u=ease(seg(T,.66,.9)),dip=k=>1-.22*Math.sin(k*Math.PI); // a slight narrowing sells the turn
  $('pic').style.transform=`translateX(-50%) scale(${1+out(seg(p,0,.92))*.3})`;
@@ -219,9 +233,9 @@ const draw=()=>{
  if((p>.84)!==met){met=p>.84;$('petals').classList.toggle('on',met);if(met&&$('sky').childElementCount<60)for(let i=0;i<7;i++)lamp($('sky'),side(r(100))-2,r(30,14),r(15,9),r(1.6),true)}
  }
  // 2. border tiles slide, alternating direction
- strips.forEach((e,i)=>{const a=top(e);if(a>-120&&a<vh+20)e.style.backgroundPositionX=`calc(50% + ${(i%2?1:-1)*(vh-a)*.45}px)`});
+ strips.forEach((e,i)=>{const a=top(e);if(a>-120&&a<vh+20)e.firstChild.style.transform=`translate3d(${((i%2?1:-1)*(vh-a)*.45)%100}px,0,0)`});
  // 3. each azulejo flips onto the wall
- const at0=top(ask);if(at0<vh*1.1&&at0>-ask.clientHeight)for(const o of cells){const k=cl((vh*(.98-o.d)-(at0+o.y))/(vh*.34));if(k!==o.k){o.k=k;o.e.style.opacity=cl(k*3);o.e.style.transform=k===1?'none':`rotateY(${(1-out(k))*-170}deg) scale(${mix(.55,1,out(k))})`}}
+ const at0=top(ask),tr=ready.azulejo?cl((performance.now()-ready.azulejo)/900):0;if(at0<vh*1.1&&at0>-ask.clientHeight)for(const o of cells){const k=Math.min(tr,cl((vh*(1.1-o.d)-(at0+o.y))/(vh*.22)));if(k!==o.k){o.k=k;o.e.style.opacity=cl(k*3);o.e.style.transform=k===1?'none':`rotateY(${(1-out(k))*-170}deg) scale(${mix(.55,1,out(k))})`}}
  // 4. panels tilt up into place, lines follow
  for(const s of[ask,day]){const q=s.querySelector('.plaque'),k=out(seg(vh-top(s),vh*.12,vh*.72));q.style.transform=k===1?'none':`translate3d(0,${(1-k)*150}px,0) rotateX(${(1-k)*-38}deg) scale(${mix(.86,1,k)})`}
  $('lemon').style.transform=`translate3d(0,${cl((top(day)-vh*.2)/vh,-1,1)*130}px,0)`;
@@ -230,15 +244,15 @@ const draw=()=>{
  const ct=top(day)+c.offsetTop;[...c.children].forEach((e,i)=>{if(e.nodeType!==1)return;const k=back(cl((vh*(.98-i*.07)-ct)/(vh*.38)));e.style.translate=`0 ${(1-k)*260}px`;e.style.opacity=cl(k*2)});
  if(!counted&&ct<vh*.72){counted=true;const t0=performance.now(),run=n=>{shown=out(cl((n-t0)/1700));if(!c.className)tick();if(shown<1)requestAnimationFrame(run)};requestAnimationFrame(run)}
  // 6. shutters stay shut until the window is in full view, then swing open
- wins.forEach(e=>{const b=e.getBoundingClientRect(),m=(b.top+b.height/2)/vh;if(m<.56)e.classList.add('open');else if(m>.9)e.classList.remove('open')});
+ wins.forEach(e=>{const b=e.getBoundingClientRect(),m=(b.top+b.height/2)/vh;if(m<.56&&ready.shut&&performance.now()-ready.shut>500&&!e.querySelector('[data-src]'))e.classList.add('open');else if(m>.9)e.classList.remove('open')});
  // 7. the night scene settles and lanterns go up by themselves
  const e1=seg(vh-top(end),0,vh*.95);$('sea').style.transform=`scale(${mix(1.28,1,out(e1))})`;
  if(!flown&&e1>.55){flown=true;for(let i=0;i<9;i++)lamp(end,r(94,0),r(34,16),r(17,10),r(4),true)}
 };
 // ease toward the real scroll position so wheels and touch both feel smooth
-let on=0;const loop=()=>{const g=scrollY-y;y+=Math.abs(g)<.4?g:g*.16;draw();on=y===scrollY?0:requestAnimationFrame(loop)};
+let on=0,until=0;let last=0;const loop=now=>{const g=scrollY-y,dt=Math.min(120,Math.max(8,now-last));last=now;y+=Math.abs(g)<.4?g:g*(1-Math.exp(-dt/85));draw();on=y===scrollY&&performance.now()>until?0:requestAnimationFrame(loop)};
 const kick=()=>{if(!on)on=requestAnimationFrame(loop)};
-addEventListener('scroll',kick,{passive:true});addEventListener('resize',()=>{if(Math.abs(innerHeight-vh)>120)vh=innerHeight;kick()});addEventListener('load',kick);
+addEventListener('scroll',kick,{passive:true});addEventListener('pic',()=>{until=performance.now()+1500;kick()});addEventListener('resize',()=>{if(Math.abs(innerHeight-vh)>120)vh=innerHeight;kick()});addEventListener('load',kick);
 draw();
 }
 }
